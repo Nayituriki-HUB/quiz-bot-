@@ -1,0 +1,6 @@
+{
+  "name": "QuizBot",
+  "description": "An intelligent quiz generator. Enter any topic, and QuizBot will create a challenging multiple-choice quiz for you in seconds, powered by the Gemini API.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
